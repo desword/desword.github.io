@@ -113,7 +113,7 @@ His research interests include **Cloud network**, **Machine Learning system** an
 
 
 # 📁 Fundings
-
+1. **PI**, Research on Integrated Sensing, Communication, and Computing Collaboration and Swarm Intelligence Transportation Orchestration for Low-Altitude Intelligent Networks, Shenzhen Basic Research Program, RMB 300k, 2027.01-2029.12.
 1. **PI**, Research on the "Sense-Connect-Control" Coupling Mechanism and Coordinated Scheduling Technology for Low-Altitude Unmanned Systems, National Natural Science Foundation of China (NSFC), RMB 300K, No. 62602660, 2027.01-2029.12.
 1. **PI** for one of the sub research topics about AI inference acceleration, National Key R&D Program of China, Science and Technology Development Fund of Macao S.A.R (FDCT), RMB 2000K，I am responsible for  ~RMB 500k，2026.01-2028.12.
 1. **PI**, 基于广域数据感知与多模态信息融合的低空任务调度技术研究, Guangdong Basic and Applied Basic Research Foundation, China, RMB 100k, No. 2026A1515011754, 2026.01-2028.12.
@@ -154,6 +154,7 @@ His research interests include **Cloud network**, **Machine Learning system** an
 # 🧭 Academic Services
 - *Journal Reviewer*: 
   - IEEE Journal on Selected Areas in Communications (JSAC) 
+  - IEEE Transactions on Networking  (ToN) 
   - IEEE Transactions on Mobile Computing (TMC) 
   - ACM Transactions on Sensor Networks (ToSN) 
   - IEEE Transactions on Wireless Communications (TWC) 
