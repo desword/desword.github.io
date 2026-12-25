@@ -151,6 +151,7 @@ His research interests include **Cloud network**, **Machine Learning system** an
 
 
 # 💬 Invited Talks
+- *2026.12*, Fast and Stable Communication for AI Agent Collaboration, *6th Macao Symposium on Cloud Computing and Intelligent Driving*. 
 - *2021.06*, Embracing the New Trend of Edge Computing in Network Platforms, *Tencent Rhinoceros Bird Study Camp 2021*. 
 
 
